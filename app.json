@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Corner Pocket",
+    "slug": "corner-pocket-pos",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "android": {
+      "package": "com.cornerpocket.pos",
+      "versionCode": 1,
+      "permissions": [
+        "BLUETOOTH", "BLUETOOTH_ADMIN",
+        "BLUETOOTH_CONNECT", "BLUETOOTH_SCAN",
+        "ACCESS_FINE_LOCATION"
+      ]
+    }
+  }
+}
